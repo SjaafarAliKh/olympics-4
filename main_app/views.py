@@ -39,6 +39,6 @@ class ZaidUpdateView(UpdateView):
 
 class ZaidDeleteView(DeleteView):
     model = Zaid
-    success_url = '/zaids/'
+    success_url = '/zaids'
     pk_url_kwarg = 'zaid_id'
 
