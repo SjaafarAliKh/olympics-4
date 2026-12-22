@@ -5,7 +5,7 @@
     <p>Name: {{zaid.name}}</p>
     <img class='zaid-images' src="{{zaid.zaid_image}}" alt="{{zaid.name}}">
     <br>
-    <a href="/zaids/{{zaid.id}}/edit">Edit Zaid</a>
+    <a href="/zaids/{{zaid.id}}/edit/">Edit Zaid</a>
 
     <form action="/zaids/{{zaid.id}}/delete/" method='post'>
         {% csrf_token %}
